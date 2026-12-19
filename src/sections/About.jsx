@@ -14,7 +14,7 @@ export default function About() {
                   src={profile.photo}
                   alt={`Portrait of ${profile.name}`}
                   loading="lazy"
-                  className="h-full w-full rounded-[1.35rem] object-cover"
+                  className="h-full w-full rounded-[1.35rem] object-cover object-top"
                 />
               ) : (
                 <div role="img" aria-label={`Photo placeholder for ${profile.name}`}>
@@ -24,10 +24,10 @@ export default function About() {
                 </div>
               )}
             </div>
-            <div className="absolute -bottom-4 -right-4 rounded-2xl border border-line bg-surface px-4 py-3 shadow-card">
-              <p className="text-xs text-muted">Based in</p>
-              <p className="text-sm font-semibold text-txt">{profile.location}</p>
-            </div>
+          </div>
+          <div className="absolute -bottom-4 -right-4 rounded-2xl border border-line bg-surface px-4 py-3 shadow-card">
+            <p className="text-xs text-muted">Based in</p>
+            <p className="text-sm font-semibold text-txt">{profile.location}</p>
           </div>
         </Reveal>
 

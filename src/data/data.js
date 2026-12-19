@@ -14,13 +14,13 @@ export const profile = {
     "I'm Alafiya, a fresher web developer who enjoys building clean, responsive pages with HTML and CSS.",
     'I use Git and GitHub to manage my work, and I’m focused on getting the fundamentals right.',
   ],
-  location: 'Pune, India',
+  location: 'Badami, Karnataka',
   // No availability claim is shown unless you set this to true.
   available: false,
   availabilityText: '',
   // Paste a direct image URL here, OR put a file in /public and use '/photo.jpg'.
   // Leave empty for the clean initials placeholder.
-  photo: '',
+  photo: '/photo.jpg',
 };
 
 // Left empty on purpose — no invented numbers. Add real ones when you have them.
