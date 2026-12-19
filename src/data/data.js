@@ -20,7 +20,7 @@ export const profile = {
   availabilityText: '',
   // Paste a direct image URL here, OR put a file in /public and use '/photo.jpg'.
   // Leave empty for the clean initials placeholder.
-  photo: '/photo.jpg',
+  photo: '/profile.jpg',
 };
 
 // Left empty on purpose — no invented numbers. Add real ones when you have them.
