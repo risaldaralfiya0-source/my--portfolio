@@ -58,6 +58,26 @@ export const skills = [
 
 export const projects = [
   {
+    name: 'MediSlot — Hospital Appointments',
+    description:
+      'A full-stack hospital appointment management platform for patients, doctors, and administrators featuring role-based dashboards, automated slot scheduling, booking workflows, and reporting.',
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Express', 'SQLite'],
+    live: 'https://hospital-appointment-orcin.vercel.app/',
+    github: 'https://github.com/risaldaralfiya0-source/hospital-appointment',
+    image: '',
+    accent: 'from-blue-500/25 to-cyan-500/10',
+  },
+  {
+    name: 'KaushalSetu — Job & Skill Portal',
+    description:
+      'A skill development and employment portal that helps local youth discover training courses, job openings, and government schemes in their area.',
+    tech: ['React', 'Vite', 'Tailwind CSS'],
+    live: 'https://job-portal-rose-nine-84.vercel.app/',
+    github: '',
+    image: '',
+    accent: 'from-indigo-500/25 to-violet-500/10',
+  },
+  {
     name: 'Responsive Landing Page',
     description:
       'A single-page website built with semantic HTML and modern CSS, designed to look and work well on both mobile and desktop.',

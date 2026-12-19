@@ -9,7 +9,7 @@ export default function Projects() {
         <SectionHeading
           eyebrow="Selected work"
           title="Things I’ve built"
-          description="A couple of simple projects I built while practising HTML, CSS and Git."
+          description="A selection of projects I’ve built, from responsive pages to full web applications."
         />
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2">
